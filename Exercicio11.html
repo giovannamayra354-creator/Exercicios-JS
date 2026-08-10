@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 11 - IF ELSE</title>
+    <script>
+        var a = Number (prompt('Digite o valor a: '));
+        var b = Number (prompt('Digite o valor b: '));
+        var c = Number (prompt('Digite o valor c: '));
+        var delta = b * b - 4 * a * c;
+        if(a != 0 && delta >= 0){
+            var R1 = (- b + Math.sqrt(delta))/(2 * a);
+            var R2 = (- b - Math.sqrt(delta))/(2 * a);
+            document.write('R1 = ' + R1.toFixed(2) + '<br/>');
+            document.write('R2 = ' + R2.toFixed(2));
+        }else{
+            document.write('Impssivel calcular');
+        }
+       </script>
+</head>
+<body>
+    
+</body>
+</html>
